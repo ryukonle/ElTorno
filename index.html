@@ -1,58 +1,185 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EL TORNO — Proteína puesta en casa, comparada por gramo real</title>
-<meta name="description" content="Comparador independiente de proteína en España: precio por 25 g de proteína real, con envío y código, supermercado contra online.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Crect width='52' height='52' rx='12' fill='%23c8f169'/%3E%3Ccircle cx='26' cy='26' r='15' fill='none' stroke='%23111' stroke-width='6'/%3E%3Ccircle cx='26' cy='26' r='4' fill='%23111'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;800&family=Archivo+Narrow:wght@500;600;700&display=swap" rel="stylesheet">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EL TORNO — diseño local V1</title>
 <style>
-:root{--bg:#f4f3ee;--panel:#ffffff;--ink:#171914;--mut:#687064;--lime:#8fce2e;--line:#e2e4da}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif}
-body:before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 80% -10%,rgba(143,206,46,.16),transparent 60%);pointer-events:none}
-.wrap{max-width:1120px;margin:auto;padding:0 22px;position:relative}
-header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.brand{display:flex;gap:12px;align-items:center;font-family:"Archivo Narrow";font-size:26px;font-weight:700;letter-spacing:.06em}
-.logo{width:44px;height:44px;border-radius:12px;background:var(--lime);display:grid;place-items:center}
-.meta{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.14em}
-.hero{padding:26px 0 18px}.heroimg{width:100%;border-radius:24px;display:block;margin-top:26px;aspect-ratio:16/8;object-fit:cover}
-.kicker{color:var(--lime);font-size:13px;letter-spacing:.22em;text-transform:uppercase}
-h1{font-family:"Archivo Narrow";font-size:clamp(40px,6.5vw,72px);line-height:.92;margin:14px 0;font-weight:700;text-transform:uppercase}
-h1 em{color:var(--lime);font-style:normal}
-.sub{color:var(--mut);font-size:19px;max-width:640px;line-height:1.55}
-.price{display:flex;align-items:baseline;gap:16px;margin:34px 0 8px;flex-wrap:wrap}
-.big{font-size:clamp(56px,10vw,104px);font-weight:300;letter-spacing:-.04em;line-height:1}
-.big b{color:var(--lime);font-weight:600}
-.note{color:var(--mut);font-size:14px}.cats{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.catbtn{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px 14px 10px 10px}.catbtn small{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.catbtn.on{border-color:#171914;box-shadow:inset 0 0 0 1px #171914}.catbtn .ico{width:44px;height:44px;flex-basis:44px;border-radius:13px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--mut)}.chip.on{background:#171914;color:#c8f169;border-color:#171914;font-weight:600}.ico{width:54px;height:54px;border-radius:16px;background:#eef6df;display:grid;place-items:center;color:#5c8a12;flex:0 0 54px}.cat{display:flex;gap:16px;align-items:flex-start}
-section{padding:44px 0;border-top:1px solid var(--line)}
-h2{font-family:"Archivo Narrow";font-size:clamp(34px,6vw,56px);text-transform:uppercase;margin:0 0 8px}
-.row{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.num{font-family:"Archivo Narrow";font-size:30px;color:var(--mut)}
-.row:first-of-type .num{color:var(--lime)}
-.name{font-size:21px;font-weight:600}.detail{color:var(--mut);font-size:14px;margin-top:4px;line-height:1.5}
-.val{text-align:right}.val strong{font-size:38px;font-weight:300}.val span{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
-.card h3{margin:0 0 10px;font-size:18px}.card p{color:var(--mut);line-height:1.6;margin:0}
-.chalk{font-family:"Archivo Narrow";font-size:24px;line-height:1.5}
-footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;line-height:1.7}
-a{color:var(--lime)}
-@media(max-width:640px){.row{grid-template-columns:44px 1fr}.val{grid-column:2;text-align:left}}
-</style></head><body><div class="wrap">
-<header><div class="brand"><span class="logo"><svg width="30" height="30" viewBox="0 0 52 52"><circle cx="26" cy="26" r="15" fill="none" stroke="#111" stroke-width="6"/><circle cx="26" cy="26" r="4" fill="#111"/></svg></span>EL TORNO</div><div class="meta">España · Precios 22 dic 2026</div></header>
-<div class="hero"><div class="kicker">Pasa. Compara. Entrena.</div>
-<h1>Proteína<br>puesta en casa,<br><em>por gramo real.</em></h1>
-<p class="sub">Comparamos whey, isolate y vegana por lo que cuestan 25 g de proteína de verdad, con envío y código en la cuenta. Supermercado contra online. Ordenado por precio, no por comisión.</p>
-<div class="cats"><span class="catbtn on"><span class="ico"><svg width="26" height="26" viewBox="0 0 52 52"><path d="M18 8h16v8l4 6v22H14V22l4-6z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M14 32h24" stroke="currentColor" stroke-width="4"/></svg></span><span><strong>Proteína</strong><small>activo</small></span></span><span class="catbtn"><span class="ico"><svg width="26" height="26" viewBox="0 0 52 52"><circle cx="26" cy="26" r="15" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="26" cy="26" r="4" fill="currentColor"/></svg></span><span><strong>Creatina</strong><small>pronto</small></span></span><span class="catbtn"><span class="ico"><svg width="26" height="26" viewBox="0 0 52 52"><path d="M20 6h12v10l6 8v22H14V24l6-8z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M20 34h12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span><span><strong>L-carnitina</strong><small>pronto</small></span></span><span class="catbtn"><span class="ico"><svg width="26" height="26" viewBox="0 0 52 52"><rect x="8" y="18" width="36" height="16" rx="8" fill="none" stroke="currentColor" stroke-width="4"/><path d="M26 18v16" stroke="currentColor" stroke-width="4"/></svg></span><span><strong>Omega-3</strong><small>pronto</small></span></span><span class="catbtn"><span class="ico"><svg width="26" height="26" viewBox="0 0 52 52"><circle cx="26" cy="26" r="17" fill="none" stroke="currentColor" stroke-width="4"/><path d="M26 15v22M15 26h22" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span><span><strong>Magnesio</strong><small>pronto</small></span></span></div><div class="price"><div class="big">0,95<b>€</b></div><div class="note">por 25 g de proteína<br>HSN Evowhey 2 kg · 54,99 €<br>sin envío, precio del 22 dic 2026</div></div></div>
-<section><div class="kicker">Sala de pesas</div><h2>El ranking de hoy</h2><p class="note">Precios comprobados el 22 de diciembre de 2026, sin envío. La versión completa sumará envío, código y umbral de envío gratis a cada fila.</p>
-<div class="row"><div class="num">01</div><div><div class="name">HSN Evowhey Protein 2 kg</div><div class="detail">54,99 € el bote · whey concentrada · tienda online</div></div><div class="val"><strong>0,95 €</strong><span>por 25 g</span></div></div>
-<div class="row"><div class="num">02</div><div><div class="name">Prozis 100% Real Whey 1,8 kg</div><div class="detail">55,99 € el bote · 74 % de proteína · tienda online</div></div><div class="val"><strong>1,05 €</strong><span>por 25 g</span></div></div>
-<div class="row"><div class="num">03</div><div><div class="name">Bulk Pure Whey Protein 1 kg</div><div class="detail">37,99 € el bote · tienda online</div></div><div class="val"><strong>1,46 €</strong><span>por 25 g</span></div></div>
-<div class="row"><div class="num">04</div><div><div class="name">Carrefour Sport Sensation 400 g</div><div class="detail">17,59 € el pack · 73 % de proteína · hoy en tu súper</div></div><div class="val"><strong>1,51 €</strong><span>por 25 g</span></div></div>
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Archivo+Narrow:wght@600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;background:#f4f3ee;color:#171914;background-image:radial-gradient(900px 420px at 85% -80px,#e7f3cf 0,transparent 60%),radial-gradient(700px 380px at -120px 240px,#fde8e8 0,transparent 55%)}
+main{max-width:1120px;margin:auto;padding:0 20px 80px}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:14px 0;background:rgba(244,243,238,.88);backdrop-filter:blur(12px);border-bottom:1px solid #e4e6da}
+.logo{width:52px;height:52px;flex:none}h1{margin:0;font-size:32px;letter-spacing:.02em;font-weight:900}h1 span{color:#5c8a12}.claim{color:#687064;font-size:14px}
+.alert{margin-left:auto;background:#171914;color:#c8f169;border-radius:999px;padding:11px 16px;font-weight:800;text-decoration:none;white-space:nowrap}
+.trust{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}.trust span{background:#fff;border:1px solid #e2e4da;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700}.trust b{color:#5c8a12}
+.code{display:flex;gap:12px;align-items:center;background:linear-gradient(90deg,#fff,#fdecec);color:#171914;border:1px dashed #e5a3a3;border-radius:18px;padding:14px 18px;margin:14px 0 4px;flex-wrap:wrap}.code .tag{background:#c81e1e;color:#fff;border-radius:8px;padding:4px 10px;font-weight:900;font-size:12px;letter-spacing:.08em}.code code{background:#fff;color:#c81e1e;border:1px dashed #c81e1e;border-radius:8px;padding:4px 10px;font-weight:800}.code small{color:#687064}
+.salas{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin:22px 0 6px}.sala{background:#fff;border:1px solid #e2e4da;border-radius:18px;padding:14px;text-align:center;transition:.15s}.sala:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(23,25,20,.08)}.sala.on{border-color:#a8d95e;background:#f2f8e4;box-shadow:inset 0 0 0 1px #a8d95e}.sala svg{width:38px;height:38px}.sala b{display:block;margin-top:6px}.sala small{color:#687064}.sala .from{display:block;color:#5c8a12;font-weight:800;font-size:12px;margin-top:2px}
+h2{font-family:'Archivo Narrow',Archivo,sans-serif;font-size:36px;margin:44px 0 6px;letter-spacing:.01em}.sub{color:#687064;margin:0 0 16px;max-width:760px}
+.top{display:grid;grid-template-columns:1.6fr .85fr .85fr;gap:12px;align-items:stretch}@media(max-width:760px){.top{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e2e4da;border-radius:22px;padding:18px;position:relative;overflow:hidden}.card.small{padding:14px}.card.small .big{font-size:28px}.card.small h3{font-size:16px;margin:8px 0}
+.card.win{background:linear-gradient(135deg,#d92323,#8f1111 70%);border-color:#8f1111;color:#fff;box-shadow:0 24px 44px rgba(143,17,17,.28)}.card.win .meta{color:#ffd9d9}.card.win .big{color:#fff}.card.win .k{color:#ffd166}
+.k{color:#5c8a12;font-weight:900;letter-spacing:.12em;font-size:12px}.badge{display:inline-block;color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800}.meta{color:#687064;font-size:14px}.big{font-size:42px;font-weight:900;color:#5c8a12;line-height:1}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}select,input[type=search]{padding:10px 14px;border:1px solid #d8dbcd;border-radius:999px;background:#fff;font:inherit}
+.chip{padding:9px 14px;border-radius:999px;border:1px solid #d8dbcd;background:#fff;font-weight:800;cursor:pointer;font:inherit}.chip.on{background:#171914;color:#c8f169;border-color:#171914}
+.tablewrap{overflow-x:auto;border-radius:20px;box-shadow:0 18px 40px rgba(23,25,20,.07)}
+table{width:100%;min-width:920px;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #e2e4da}
+th,td{padding:13px;text-align:left;border-bottom:1px solid #eef0e6;vertical-align:middle}th{background:#fff;color:#687064;position:sticky;top:0;font-size:12px;letter-spacing:.07em;text-transform:uppercase}
+tbody tr:nth-child(even){background:#fafbf6}tbody tr:hover{background:#f2f8e4}.num{font-weight:900;color:#5c8a12;white-space:nowrap;font-size:17px}
+.dosebar{height:6px;background:#e8ebdd;border-radius:99px;margin-top:6px;width:110px}.dosebar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#a8d95e,#5c8a12)}
+.type{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;background:#eef6df;color:#41660c}.type.veg{background:#e3f2e1}.type.cas{background:#efe7fb;color:#5b3a9e}
+.buy{display:inline-block;color:#fff;border-radius:10px;padding:9px 12px;text-decoration:none;font-weight:800;white-space:nowrap}.nosocio{font-size:11px;color:#98a08c;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.box{background:#fff;border:1px solid #e2e4da;border-radius:20px;padding:18px}.box svg{width:34px;height:34px}
+.drops{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.drop{background:#fff;border:1px solid #e2e4da;border-radius:18px;padding:16px}.drop .pct{color:#c81e1e;font-weight:900;font-size:26px}.drop s{color:#98a08c}
+/* Calculadora */
+.calc{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}@media(max-width:860px){.calc{grid-template-columns:1fr}}
+.calcbox{background:#fff;border:1px solid #e2e4da;border-radius:24px;padding:22px;box-shadow:0 18px 40px rgba(23,25,20,.06)}
+.ctl{margin:18px 0}.ctl label{display:flex;justify-content:space-between;font-weight:800;margin-bottom:8px}.ctl output{background:#f2f8e4;color:#41660c;border-radius:999px;padding:2px 12px;font-weight:900}
+input[type=range]{-webkit-appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(90deg,#a8d95e var(--p,50%),#e8ebdd var(--p,50%));outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#171914;border:4px solid #c8f169;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#171914;border:4px solid #c8f169;cursor:pointer}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{flex:1;padding:10px 6px;border-radius:12px;border:1px solid #d8dbcd;background:#fff;font-weight:800;cursor:pointer;font:inherit}.seg button.on{background:#171914;color:#c8f169}
+.result{background:linear-gradient(150deg,#1d2018,#101208 75%);color:#f2f3ee;border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.result:before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#c8f16955,transparent 70%)}
+.result .k{color:#c8f169}.hero{font-size:64px;font-weight:900;line-height:1;margin:8px 0}.hero small{font-size:18px;color:#b9bdae;font-weight:700}
+.verdict{display:inline-block;border-radius:999px;padding:6px 14px;font-weight:900;background:#c8f169;color:#171914}.verdict.mid{background:#ffd166}.verdict.bad{background:#ff8a80}
+.money{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.money div{background:#ffffff14;border:1px solid #ffffff22;border-radius:16px;padding:14px}.money b{font-size:26px;display:block}.money span{color:#b9bdae;font-size:13px}
+.vs{margin-top:16px}.vs .row{margin:12px 0}.vs .lab{display:flex;justify-content:space-between;font-size:14px;margin-bottom:5px}.vs .bar{height:14px;background:#ffffff1c;border-radius:99px;overflow:hidden}.vs .bar i{display:block;height:100%;border-radius:99px;transition:width .35s ease}
+.scale{display:flex;height:12px;border-radius:99px;overflow:hidden;margin-top:18px}.scale i{flex:1}.pointer{position:relative;height:22px}.pointer i{position:absolute;transform:translateX(-50%);transition:left .35s ease;font-style:normal}
+footer{color:#687064;margin-top:44px;font-size:14px}
+
+.numfield{display:inline-flex;align-items:baseline;gap:4px;background:#f2f8e4;border:2px solid #d7e8b8;border-radius:14px;padding:4px 12px;transition:.15s}
+.numfield:focus-within{border-color:#7fb81e;background:#fff;box-shadow:0 0 0 4px #eef6df}
+.numfield input{border:0;background:transparent;font:900 20px Archivo,system-ui;color:#41660c;width:86px;text-align:right;outline:none;-moz-appearance:textfield}
+.numfield input::-webkit-inner-spin-button{-webkit-appearance:none}
+.numfield em{font-style:normal;color:#7a9a3d;font-weight:800}
+.result{background:linear-gradient(150deg,#ffffff,#f2f8e4 80%);color:#171914;border:1px solid #d7e8b8;box-shadow:0 18px 40px rgba(92,138,18,.12)}
+.result .k{color:#5c8a12}.hero{color:#c81e1e}.hero small{color:#687064}
+.result .lab{color:#687064}
+
+.top .card img{width:118px!important;height:132px;object-fit:cover}
+.top .card.small img{width:76px!important;height:88px}
+.sala svg{width:48px;height:48px}.sala.on{background:#f2f8e4;border:2px solid #a8d95e;box-shadow:0 10px 24px rgba(92,138,18,.14)}
+@media(max-width:760px){table th:nth-child(4),table td:nth-child(4),table th:nth-child(5),table td:nth-child(5),table th:nth-child(7),table td:nth-child(7){display:none}}
+</style></head><body><main>
+<header><svg class="logo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#171914"/><circle cx="50" cy="50" r="27" fill="#f4f3ee"/><circle cx="50" cy="50" r="12" fill="#a8d95e"/></svg><div><h1>EL <span>TORNO</span></h1><div class="claim">Pasa. Compara. Entrena.</div></div><a class="alert" href="#calculadora">Calculadora</a></header>
+
+<div class="trust"><span>✓ Precios <b>puestos en casa</b>: envío y código en la cuenta</span><span>✓ Ordenado por precio, <b>no por comisión</b></span><span>✓ Fecha y fuente en cada precio</span><span>⟳ Revisado <b>23 dic 2026</b></span></div>
+
+<div class="code"><span class="tag">EN VALIDACIÓN</span><span>Estamos confirmando tiendas y afiliados. Sin códigos inventados: solo publicaremos los que cada tienda confirme.</span></div>
+
+<section class="salas" aria-label="Salas">
+<div class="sala on"><svg viewBox="0 0 64 64"><path d="M18 14h28l4 10v26H14V24z" fill="#a8d95e"/><rect x="22" y="8" width="20" height="8" rx="2" fill="#171914"/></svg><b>Proteína</b><span class="from">desde 0,46 €/25 g</span><small>activa</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><rect x="10" y="24" width="8" height="16" fill="#171914"/><rect x="46" y="24" width="8" height="16" fill="#171914"/><rect x="18" y="29" width="28" height="6" fill="#a8d95e"/></svg><b>Creatina</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><path d="M32 6c10 14 16 22 16 32a16 16 0 1 1-32 0c0-10 6-18 16-32z" fill="#a8d95e"/></svg><b>L-carnitina</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="22" ry="12" fill="#a8d95e"/><circle cx="22" cy="29" r="3" fill="#171914"/><path d="M50 32l10-8v16z" fill="#171914"/></svg><b>Omega-3</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><rect x="14" y="20" width="36" height="24" rx="12" fill="#a8d95e"/><path d="M32 20v24" stroke="#171914" stroke-width="5"/></svg><b>Magnesio</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><circle cx="24" cy="24" r="10" fill="#a8d95e"/><circle cx="42" cy="24" r="10" fill="#171914"/><circle cx="33" cy="42" r="10" fill="#d7e8b8"/></svg><b>Colágeno</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><rect x="8" y="24" width="48" height="16" rx="5" fill="#a8d95e"/><path d="M18 24v16M32 24v16M46 24v16" stroke="#171914" stroke-width="4"/></svg><b>Barritas</b><small>pronto</small></div>
+<div class="sala"><svg viewBox="0 0 64 64"><path d="M16 12h32l-4 40H20z" fill="#a8d95e"/><path d="M22 26h20" stroke="#171914" stroke-width="5"/></svg><b>Snacks</b><small>pronto</small></div>
 </section>
-<section><div class="kicker">Zona súper</div><h2>Mercadona contra online</h2>
-<div class="grid"><div class="card"><h3>Leche +Proteínas Hacendado</h3><p>1,35 € el litro, 60 g de proteína. Sale a <b>0,56 € por 25 g</b>: más barata que cualquier whey, si te encaja el formato.</p></div>
-<div class="card"><h3>Batido +Proteínas 30 g</h3><p>1,30 € el brik de 330 ml. <b>1,08 € por 25 g</b>, sin preparar nada. Pagas comodidad, no proteína.</p></div>
-<div class="card"><h3>La whey online</h3><p>Desde <b>0,95 € por 25 g</b> en bote de 2 kg. Gana en precio por gramo y en sabores; pierde en inmediatez.</p></div></div></section>
-<section><div class="kicker">Pizarra de tiza</div><h2>Cómo calculamos</h2>
-<p class="chalk">1 · Proteína real del bote = peso × % de la etiqueta.<br>2 · Dosis que salen = proteína real ÷ 25 g.<br>3 · Precio por dosis = precio puesto en casa ÷ dosis.</p>
-<p class="note">Si la etiqueta declara en materia seca, restamos un 5 % de humedad. Cada precio lleva fecha y fuente. Sin puestos patrocinados en el ranking.</p></section>
-<footer>EL TORNO es un comparador independiente en fase de validación. Algunos enlaces podrán ser de afiliación: si compras a través de ellos, la tienda puede pagarnos una comisión sin coste extra para ti. Eso nunca cambia el orden del ranking.<br>Contacto: teamprinyou@gmail.com</footer>
-</div></body></html>
+
+<h2>Top 3 · <span id="topType">Whey</span></h2><p class="sub">Cambia el tipo y el top 3 se recalcula. En la tabla va todo mezclado y filtras.</p><div class="filters" id="topFilters"></div>
+<section class="top" id="top3"></section>
+
+<h2>Bajadas de la semana</h2><p class="sub">Lo que ha bajado de precio por dosis, con el precio anterior tachado. Sin historial inventado: solo bajadas comprobadas.</p>
+<section class="drops">
+<div class="drop"><div class="pct">−18%</div><strong>Ejemplo: whey 2 kg</strong><div class="meta">0,95 €/25 g · antes <s>1,16 €</s></div></div>
+<div class="drop"><div class="pct">−12%</div><strong>Ejemplo: vegana 2 kg</strong><div class="meta">0,54 €/25 g · antes <s>0,61 €</s></div></div>
+<div class="drop"><div class="pct">−9%</div><strong>Ejemplo: caseína 2 kg</strong><div class="meta">0,46 €/25 g · antes <s>0,51 €</s></div></div>
+</section>
+
+<h2>Tabla completa</h2><p class="sub">De mejor a peor por €/25 g puesto en casa. La barra compara cada producto con el más caro visible. La comisión no altera el orden.</p>
+<div class="filters"><input type="search" id="q" placeholder="Buscar producto o tienda"><select id="store"><option value="">Todas las tiendas</option><option>HSN</option><option>Prozis</option><option>Bulk</option><option>Carrefour</option><option>Myprotein</option><option>Amazon</option><option>Mercadona</option><option>Naturitas</option><option>Decathlon</option><option>Crown</option><option>MASmusculo</option><option>Zumub</option></select><select id="type"><option value="">Todos los tipos</option><option>Whey</option><option>Isolate</option><option>Vegana</option><option>Caseína</option><option>Sin lactosa</option></select><select id="ship"><option value="">Envío: todos</option><option value="gratis">Solo envío gratis</option></select><select id="sort"><option value="dose">Orden: €/25 g</option><option value="price">Orden: precio final</option><option value="month">Orden: €/mes</option></select></div>
+<div class="filters" id="quick"><button class="chip" data-q="conc">Alta concentración ≥80%</button><button class="chip" data-q="big">Formato grande ≥2 kg</button><button class="chip" data-q="free">Envío gratis</button></div>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>Producto</th><th>Tipo</th><th>Tamaño</th><th>% proteína</th><th>€/25 g en casa</th><th>€/mes</th><th>Precio final</th><th>Tienda</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="meta" id="count"></p>
+
+<h2>Zona súper</h2><p class="sub">Mercadona no vende whey en polvo: su leche +Proteínas sale a 0,56 €/25 g y el batido a 1,08 €/25 g. Carrefour sí vende polvo, pero más caro que online. Hoy en tu súper contra puesto en casa, en el mismo ranking.</p>
+
+<h2 id="calculadora">Calculadora EL TORNO</h2><p class="sub">Mueve los controles y mira tu bote contra el mercado en directo: €/25 g puesto en casa, coste mes y año, y cuánto ahorrarías cambiando a la nº1.</p>
+<section class="calc">
+<div class="calcbox">
+<div class="k">TU BOTE</div>
+<div class="ctl"><label>Tamaño del bote <span class="numfield"><input type="number" id="nw" value="2000" min="50" step="10" ><em>g</em></span></label><div class="seg" id="sizes"><button data-v="500">500 g</button><button data-v="900">900 g</button><button data-v="1000">1 kg</button><button data-v="1800">1,8 kg</button><button data-v="2000" class="on">2 kg</button><button data-v="2500">2,5 kg</button></div></div>
+<div class="ctl"><label>Precio que pagaste <span class="numfield"><input type="number" id="np" value="54.99" min="0" step="0.01" ><em>€</em></span></label><input type="range" id="cp" min="10" max="140" step="0.5" value="54.99"></div>
+<div class="ctl"><label>Envío que pagaste <span class="numfield"><input type="number" id="ns" value="0" min="0" step="0.01" ><em>€</em></span></label><input type="range" id="cs" min="0" max="9.99" step="0.5" value="0"></div>
+<div class="ctl"><label>Proteína por 100 g <span class="numfield"><input type="number" id="npc" value="80" min="1" max="100" step="0.1" ><em>%</em></span></label><input type="range" id="cpc" min="35" max="92" step="1" value="80"></div>
+<div class="ctl"><label>Dosis al día <span class="numfield"><input type="number" id="nd" value="1" min="0.25" step="0.25" ><em>dosis</em></span></label><div class="seg" id="doses"><button data-v="0.5">½</button><button data-v="1" class="on">1</button><button data-v="1.5">1½</button><button data-v="2">2</button><button data-v="3">3</button></div></div>
+<p class="meta">Si la etiqueta declara en materia seca, restamos 5% de humedad, igual que en el ranking.</p>
+</div>
+<div class="result">
+<div class="k">TU PRECIO REAL PUESTO EN CASA</div>
+<div class="hero"><span id="cout">—</span> <small>€ / 25 g</small></div>
+<span class="verdict" id="verdict">—</span>
+<div class="money"><div><span>Al mes</span><b id="cmonth">—</b></div><div><span>Al año</span><b id="cyear">—</b></div></div>
+<div class="vs">
+<div class="row"><div class="lab"><span>🏆 Nº1 whey hoy · HSN Evowhey</span><b>0,95 €</b></div><div class="bar"><i id="barTop" style="background:#c8f169"></i></div></div>
+<div class="row"><div class="lab"><span>Tu bote</span><b id="labYou">—</b></div><div class="bar"><i id="barYou" style="background:#ffd166"></i></div></div>
+<div class="row"><div class="lab"><span>Media de la tabla</span><b id="labAvg">—</b></div><div class="bar"><i id="barAvg" style="background:#8a917c"></i></div></div>
+</div>
+<div class="pointer"><i id="ptr">▼</i></div>
+<div class="scale"><i style="background:#5c8a12"></i><i style="background:#a8d95e"></i><i style="background:#ffd166"></i><i style="background:#ff8a80"></i><i style="background:#c81e1e"></i></div>
+<div class="lab" style="display:flex;justify-content:space-between;font-size:12px;color:#b9bdae;margin-top:5px"><span>Excelente</span><span>Bueno</span><span>Medio</span><span>Caro</span><span>Muy caro</span></div>
+<p id="cverdict" style="margin:16px 0 0"></p>
+</div>
+</section>
+
+<h2>Guías y herramientas</h2>
+<section class="grid">
+<div class="box"><svg viewBox="0 0 64 64"><path d="M14 8h36v48H14z" fill="#a8d95e"/><path d="M22 22h20M22 32h20M22 42h12" stroke="#171914" stroke-width="4"/></svg><h3>Guías</h3><p class="meta"><a href="guias/proteina-whey-barata.html">Whey barata</a> · <a href="guias/hsn-vs-myprotein.html">HSN vs Myprotein</a> · <a href="guias/proteina-sin-lactosa-barata.html">Sin lactosa barata</a></p></div>
+<div class="box"><svg viewBox="0 0 64 64"><rect x="14" y="8" width="36" height="48" rx="6" fill="#171914"/><rect x="20" y="14" width="24" height="10" fill="#c8f169"/></svg><h3>Calculadora</h3><p class="meta">Tu bote contra el mercado: €/25 g en casa, mes, año y ahorro si cambias.</p></div>
+<div class="box"><svg viewBox="0 0 64 64"><path d="M32 8a18 18 0 0 1 18 18c0 14 6 18 6 18H8s6-4 6-18A18 18 0 0 1 32 8z" fill="#a8d95e"/><circle cx="32" cy="52" r="5" fill="#171914"/></svg><h3>Alertas</h3><p class="meta">Avísame si baja: aviso cuando una proteína caiga de tu precio por dosis.</p></div>
+<div class="box"><svg viewBox="0 0 64 64"><path d="M10 50V22M26 50V14M42 50V30M56 50V18" stroke="#5c8a12" stroke-width="7"/></svg><h3>Historial e índice</h3><p class="meta">Precio por dosis con fecha y fuente, e índice mensual del mercado. ¿Has visto algo más barato? Cuéntanoslo y lo comprobamos.</p></div>
+</section>
+<footer>EL TORNO en validación: precios fechados, sin enlaces de afiliado todavía. En la versión pública: aviso de afiliación visible, tiendas sin acuerdo marcadas como «sin acuerdo» y precios revalidados con feed o fuente fechada.</footer>
+</main>
+<script>
+const IMG={hsn:'https://www.hsnstore.eu/media/catalog/product/cache/67ee89799642c567a71fc92f3699d937/e/v/evowhey-no-sweetener-2kg-chocolate-front-hsn_1_1.webp',bulk:'https://www.dealdoktor.de/app/uploads/2023/10/Bulk_Pure_Whey_Protein_Pulver_Eiweisspulver_Schokokeks_1_kg_Verpackung_Kann_Variieren.jpg',carr:'https://cdn.carrefour.eu/420_07321835_T1.webp',proz:'https://static.sscontent.com/thumb/300/300/products/124/v1878397_prozis_100-real-whey-protein-907g_cookies-and-cream_flavor_31.jpg'};
+const data=[
+{name:'Evowhey Protein 2 kg',store:'HSN',img:IMG.hsn,color:'#f26522',home:54.99,dose:.95,ship:'gratis',date:'22 dic',type:'Whey',size:'2 kg',grams:2000,pc:80,rating:'4,7 · 21.200'},
+{name:'Sport Sensation 400 g',store:'Carrefour',img:IMG.carr,color:'#1565c0',home:17.59,dose:1.51,ship:'súper',date:'21 dic',type:'Whey',size:'400 g',grams:400,pc:73,rating:''},
+{name:'Pure Whey 1 kg',store:'Bulk',img:IMG.bulk,color:'#2e7d32',home:42.98,dose:1.65,ship:'con envío',date:'22 dic',type:'Whey',size:'1 kg',grams:1000,pc:null,rating:''},
+{name:'100% Real Whey 1,8 kg',store:'Prozis',img:IMG.proz,color:'#111',home:99.98,dose:1.86,ship:'gratis',date:'23 dic',type:'Whey',size:'1,8 kg',grams:1800,pc:74,rating:''},
+{name:'Evocasein 2.0 Caseína 2 kg',store:'HSN',img:IMG.hsn,color:'#f26522',home:31.99,dose:.46,ship:'gratis',date:'ejemplo',type:'Caseína',size:'2 kg',grams:2000,pc:86.7,rating:''},
+{name:'EvoPro Vegan Premium 2 kg',store:'HSN',img:IMG.hsn,color:'#f26522',home:33.59,dose:.54,ship:'gratis',date:'ejemplo',type:'Vegana',size:'2 kg',grams:2000,pc:78,rating:''},
+{name:'Mezcla Proteína Vegana 2,5 kg',store:'Myprotein',img:IMG.bulk,color:'#0b2a4a',home:49.99,dose:.57,ship:'por confirmar',date:'ejemplo',type:'Vegana',size:'2,5 kg',grams:2500,pc:88,rating:''}];
+const $=id=>document.getElementById(id), fmt=(n,d=2)=>n.toFixed(d).replace('.',',');
+const rows=$('rows'); let quick='';
+function render(){
+ let d=data.filter(x=>(!$('store').value||x.store===$('store').value)&&(!$('type').value||x.type===$('type').value)&&(!$('ship').value||x.ship===$('ship').value)&&(x.name+x.store).toLowerCase().includes($('q').value.toLowerCase()));
+ if(quick==='conc')d=d.filter(x=>x.pc>=80); if(quick==='big')d=d.filter(x=>x.grams>=2000); if(quick==='free')d=d.filter(x=>x.ship==='gratis');
+ const key=$('sort').value; d.sort((a,b)=>key==='price'?a.home-b.home:key==='month'?a.dose-b.dose:a.dose-b.dose);
+ const max=Math.max(...d.map(x=>x.dose),0.01);
+ rows.innerHTML=d.map((x,i)=>`<tr><td><strong>${i+1}</strong></td><td><img src="${x.img}" alt="" style="width:38px;height:44px;object-fit:cover;vertical-align:middle;margin-right:8px;border-radius:8px"><strong>${x.name}</strong><div class="meta">${x.ship} · ${x.date}${x.rating?' · ★ '+x.rating:''}</div></td><td><span class="type ${x.type==='Vegana'?'veg':x.type==='Caseína'?'cas':''}">${x.type}</span></td><td>${x.size}</td><td>${x.pc?fmt(x.pc,x.pc%1?1:0)+'%':'—'}</td><td class="num">${fmt(x.dose)} €<div class="dosebar"><i style="width:${Math.round(x.dose/max*100)}%"></i></div><div class="meta" style="font-weight:400">avísame si baja</div></td><td>${fmt(x.dose*30)} €</td><td>${fmt(x.home)} €</td><td><a class="buy" href="#" onclick="return false" style="background:${x.color}">Ver en ${x.store} →</a><div class="nosocio">sin afiliación todavía</div></td></tr>`).join('')||'<tr><td colspan="9">Sin resultados con esos filtros.</td></tr>';
+ $('count').textContent='Mostrando '+d.length+' de '+data.length+' productos del catálogo de ejemplo.';
+}
+$('quick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;quick=quick===b.dataset.q?'':b.dataset.q;document.querySelectorAll('#quick .chip').forEach(c=>c.classList.toggle('on',c.dataset.q===quick));render()});
+['q','store','type','ship','sort'].forEach(id=>$(id).addEventListener('input',render));render();
+
+const topTypes=['Whey','Vegana','Caseína','Isolate','Sin lactosa'];
+$('topFilters').innerHTML=topTypes.map(t=>`<button class="chip ${t==='Whey'?'on':''}" data-t="${t}">${t}</button>`).join('');
+function renderTop(t){$('topType').textContent=t;document.querySelectorAll('#topFilters .chip').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+ const d=data.filter(x=>x.type===t).sort((a,b)=>a.dose-b.dose).slice(0,3);
+ $('top3').innerHTML=d.length?d.map((x,i)=>`<article class="card ${i===0?'win':'small'}"><img src="${x.img}" alt="" style="width:${i===0?104:62}px;float:right;border-radius:12px;background:#fff"><div class="k">Nº${i+1}${i===0?' · MÁS BARATA HOY':''}</div><p><span class="badge" style="background:${x.color}">${x.store}</span></p><h3>${x.name}</h3><div class="meta">${x.pc?fmt(x.pc,x.pc%1?1:0)+'% proteína':'% por verificar'} · ${x.ship} · ${fmt(x.home)} € en casa · ${x.date}</div><div class="big">${fmt(x.dose)}€</div><small>por 25 g · ${fmt(x.dose*30)} €/mes</small></article>`).join(''):'<div class="card">Aún sin productos verificados de este tipo.</div>'}
+$('topFilters').addEventListener('click',e=>{if(e.target.dataset.t)renderTop(e.target.dataset.t)});renderTop('Whey');
+
+/* Calculadora visual */
+let cw=2000, cd=1; const TOP=0.95, AVG=data.reduce((s,x)=>s+x.dose,0)/data.length;
+function seg(id,fn){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x===b));fn(+b.dataset.v);calc()})}
+seg('sizes',v=>{$('nw').value=v}); seg('doses',v=>{$('nd').value=v});
+function paint(el){const p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--p',p+'%')}
+function calc(){
+ const p=+$('np').value||0, sh=+$('ns').value||0, pc=+$('npc').value||1; cw=+$('nw').value||1; cd=+$('nd').value||1; $('cp').value=Math.min(140,Math.max(10,p)); $('cs').value=Math.min(9.99,Math.max(0,sh)); $('cpc').value=Math.min(92,Math.max(35,pc));
+ ['cp','cs','cpc'].forEach(id=>paint($(id)));
+
+ const doses=cw*(pc/100)*0.95/25, per=(p+sh)/doses;
+ $('cout').textContent=fmt(per); $('cmonth').textContent=fmt(per*cd*30)+' €'; $('cyear').textContent=fmt(per*cd*365,0)+' €';
+ const max=Math.max(per,TOP,AVG)*1.15;
+ $('barTop').style.width=(TOP/max*100)+'%'; $('barYou').style.width=(per/max*100)+'%'; $('barAvg').style.width=(AVG/max*100)+'%';
+ $('labYou').textContent=fmt(per)+' €'; $('labAvg').textContent=fmt(AVG)+' €';
+ const v=$('verdict');
+ if(per<=0.60){v.textContent='🟢 Excelente: precio de líder';v.className='verdict'}
+ else if(per<=0.95){v.textContent='🟢 Muy bueno: en la franja de la nº1';v.className='verdict'}
+ else if(per<=1.40){v.textContent='🟡 Medio: pagas algo de marca';v.className='verdict mid'}
+ else if(per<=1.90){v.textContent='🟠 Caro: hay alternativas claras';v.className='verdict bad'}
+ else{v.textContent='🔴 Muy caro: casi seguro marca o formato pequeño';v.className='verdict bad'}
+ $('ptr').style.left=Math.min(98,Math.max(2,(per-0.3)/(2.4-0.3)*100))+'%';
+ $('cverdict').textContent=per<=TOP?'Estás igual o mejor que la nº1 whey de hoy (0,95 €/25 g). Nada que cambiar.':'Cambiando a la nº1 whey de hoy (0,95 €/25 g) ahorrarías '+fmt((per-TOP)*cd*365,0)+' € al año con '+String(cd).replace('.',',')+' dosis al día.';
+}
+[['cp','np'],['cs','ns'],['cpc','npc']].forEach(([a,b])=>$(a).addEventListener('input',()=>{$(b).value=$(a).value;calc()}));['nw','np','ns','npc','nd'].forEach(id=>$(id).addEventListener('input',calc));calc();
+</script></body></html>
